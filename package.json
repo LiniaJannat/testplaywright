@@ -1,0 +1,18 @@
+{
+  "name": "medicare-web-client-v2-playwright-tests",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Playwright UI automation (POM) for medicare-web-client-v2",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:debug": "playwright test --debug",
+    "codegen": "playwright codegen"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0",
+    "typescript": "^5.7.0",
+    "ts-node": "^10.9.2"
+  }
+}
